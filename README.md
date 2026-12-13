@@ -1,5 +1,9 @@
 # Pancing Senja
 
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/logs-id/fishing-game/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/logs-id/fishing-game/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+
 A complete, original fishing game that plays offline in a desktop browser.
 Pick a spot on the lake, cast your line, read the bobber, and fight the
 fish — keep the line tension in the green, or the line snaps and the fish
